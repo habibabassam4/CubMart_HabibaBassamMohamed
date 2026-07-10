@@ -1,0 +1,185 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#ffffff;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#1E3A8A;
+}
+h3{
+  color:#1E3A8A;  
+}
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+.table{
+    border: 3px solid #1E3A8A
+}
+.table th,.table td{
+    border: 3px solid #1E3A8A ;
+}
+.nav-link{
+    color:white !important;
+    transition:.4s;
+}
+
+.nav-link:hover{
+    color:#ffffff ;
+    opacity: 0.7;
+}
+
+
+
+.hero{
+    height:100vh;
+    background:#DBEAFE;
+
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    color:#1E3A8A;
+    text-align:center;
+    animation:fadeIn 2s;
+}
+
+.hero h1{
+    animation:slideDown 1.5s;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.hero .btn{
+    transition:.4s;
+}
+
+.hero .btn:hover{
+    transform:scale(1.1);
+}
+
+
+
+.feature-card,
+.product-card,
+.review-card{
+    transition:.5s;
+    border:none;
+    margin-bottom:25px;
+}
+
+.feature-card:hover,
+.product-card:hover,
+.review-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+
+
+.btn-primary{
+    background: #1E3A8A;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#1D4ED8;
+}
+
+
+
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#2563EB;
+    box-shadow:0 0 8px rgba(37,99,235,.3);
+}
+
+
+
+footer{
+    margin-top:40px;
+}
+
+
+
+.badge{
+    font-size:14px;
+    padding:8px 12px;
+}
+
+
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+@keyframes slideDown{
+
+from{
+transform:translateY(-60px);
+opacity:0;
+}
+
+to{
+transform:translateY(0);
+opacity:1;
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.card{
+margin-bottom:20px;
+}
+
+}
